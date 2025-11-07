@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vending Machine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1> Vending Machine</h1>
+
+    <div class="items-row">
+      <div class="item">
+        <h3>Coke Rs.30</h3>
+        <p>Stock: <span id="stock-coke">10</span></p>
+        <div class="controls">
+          <button onclick="decrement('coke')">-</button>
+          <span id="qty-coke">0</span>
+          <button onclick="increment('coke')">+</button>
+        </div>
+        <button class="buy-btn" onclick="buyItem('coke')">Buy</button>
+      </div>
+
+      <div class="item">
+        <h3>Munch Rs.20</h3>
+        <p>Stock: <span id="stock-munch">10</span></p>
+        <div class="controls">
+          <button onclick="decrement('munch')">-</button>
+          <span id="qty-munch">0</span>
+          <button onclick="increment('munch')">+</button>
+        </div>
+        <button class="buy-btn" onclick="buyItem('munch')">Buy</button>
+      </div>
+
+      <div class="item">
+        <h3>KitKat Rs.15</h3>
+        <p>Stock: <span id="stock-kitkat">10</span></p>
+        <div class="controls">
+          <button onclick="decrement('kitkat')">-</button>
+          <span id="qty-kitkat">0</span>
+          <button onclick="increment('kitkat')">+</button>
+        </div>
+        <button class="buy-btn" onclick="buyItem('kitkat')">Buy</button>
+      </div>
+
+      <div class="item">
+        <h3>Dairy Milk Rs.25</h3>
+        <p>Stock: <span id="stock-dairy">10</span></p>
+        <div class="controls">
+          <button onclick="decrement('dairy')">-</button>
+          <span id="qty-dairy">0</span>
+          <button onclick="increment('dairy')">+</button>
+        </div>
+        <button class="buy-btn" onclick="buyItem('dairy')">Buy</button>
+      </div>
+      <div class="item">
+        <h3>pepsi Rs.30</h3>
+        <p>Stock: <span id="stock-pepsi">10</span></p>
+        <div class="controls">
+          <button onclick="decrement('pepsi')">-</button>
+          <span id="qty-pepsi">0</span>
+          <button onclick="increment('pepsi')">+</button>
+        </div>
+        <button class="buy-btn" onclick="buyItem('pepsi')">Buy</button>
+      </div>
+      <div class="item">
+        <h3>Lays Rs.25</h3>
+        <p>Stock: <span id="stock-Lays">10</span></p>
+        <div class="controls">
+          <button onclick="decrement('Lays')">-</button>
+          <span id="qty-Lays">0</span>
+          <button onclick="increment('Lays')">+</button>
+        </div>
+        <button class="buy-btn" onclick="buyItem('Lays')">Buy</button>
+      </div>
+
+    </div>
+    <div id="payment-section" style="display:none;">
+      <h3>Mode of Payment</h3>
+      <select id="payment">
+        <option value="">Select</option>
+        <option value="cash">Cash</option>
+        <option value="gpay">GPay</option>
+      </select>
+      <button onclick="makePayment()">Pay</button>
+    </div>
+
+    <div id="gpay-section" style="display:none;">
+      <input type="password" id="pin" placeholder="Enter 6-digit PIN" maxlength="6">
+      <button onclick="verifyPin()">Verify</button>
+    </div>
+    <div id="bill-section"></div>
+
+    <p id="message"></p>
+  </div>
+  <div id="bill-section" style="margin-top:20px;"></div>
+  
+  
+  <script src="index.js"></script>
+</body>
+</html> 

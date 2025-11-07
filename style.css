@@ -1,0 +1,96 @@
+body {
+  background-color: #f2f2fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 95%;
+  max-width: 1500px;
+  text-align: center;
+}
+
+h1 {
+  color: #24893f;
+  margin-bottom: 20px;
+}
+
+.items-row {
+  display:grid;
+  grid-template-columns: repeat(3, 220px);
+  justify-content: space-around;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.item {
+  background: #c9a774;
+  padding: 15px;
+  border-radius: 10px;
+  width: 150px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.item h3 {
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.controls button {
+  width: 30px;
+  height: 30px;
+  font-size: 18px;
+  background-color: #317f4b;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.controls span {
+  width: 40px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.buy-btn {
+  background-color: #41762e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 15px;
+  cursor: pointer;
+}
+
+.buy-btn:hover {
+  background-color: #307729;
+}
+
+select, input {
+  margin: 8px 0;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  cursor: pointer;
+}
+
+#message {
+  margin-top: 10px;
+  font-weight: bold;
+}
